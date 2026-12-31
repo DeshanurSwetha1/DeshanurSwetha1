@@ -7,7 +7,6 @@
 
 ### 👩‍💻 About Me
 - 🎓 CSE Student passionate about *AI, Deep Learning & Full-Stack Development*
-- 🌱 Currently learning *Flask, React & Neural Networks*
 - 🚀 Love solving problems & building useful tech solutions
 - 🎯 Goal: Become a *Software Developer / AI Engineer*
 - ⚡ Fun fact: I turn coffee into code ☕💻
@@ -17,16 +16,13 @@
 ### 🛠 Tech Skills
 
 Programming:  
-🧠 C • Java • Python  
+🧠 C • Java  
 
 Web Development:  
-🌐 HTML • CSS • JavaScript • React • Flask  
+🌐 HTML • CSS • JavaScript  
 
 Database:  
-🗄 SQL , MongoDB
-
-Core CS:  
-📘 Data Structures & Algorithms  
+🗄 SQL  
 
 Tools:  
 ⚙ Git • GitHub • VS Code
